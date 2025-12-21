@@ -46,7 +46,7 @@ jobs:
 
       - name: Install wk and e1071 from source
         if: runner.os == 'macOS'
-        run: Rscript -e 'pak::pkg_install(c("wk", "e1071"), type = "source")'
+        run: Rscript -e 'pak::pkg_install(c("wk", "e1071"))'
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         env:
