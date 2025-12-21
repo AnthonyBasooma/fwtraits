@@ -6,3 +6,8 @@ cache
 cache1
 docs
 datachecks
+querries.R
+.Rhistory
+.RData
+.DS_Store
+.quarto
