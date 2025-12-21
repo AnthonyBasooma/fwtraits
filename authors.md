@@ -30,13 +30,13 @@ Source:
 [`DESCRIPTION`](https://github.com/AnthonyBasooma/fwtraits/blob/master/DESCRIPTION)
 
 Basooma A (2025). *fwtraits: Extract Species Ecological Parameters from
-Www.freshwaterecology.info*. R package version 1.0.0,
+Www.freshwaterecology.info*. R package version 1.0.1,
 <https://github.com/AnthonyBasooma/fwtraits>.
 
     @Manual{,
       title = {fwtraits: Extract Species Ecological Parameters from Www.freshwaterecology.info},
       author = {Anthony Basooma},
       year = {2025},
-      note = {R package version 1.0.0},
+      note = {R package version 1.0.1},
       url = {https://github.com/AnthonyBasooma/fwtraits},
     }
