@@ -40,9 +40,9 @@ jobs:
           http-user-agent: ${{ matrix.config.http-user-agent }}
           use-public-rspm: true
 
-      - name: Install gfortran (macOS)
-        if: runner.os == 'macOS'
-        run: brew install gcc
+      - name: Install wk and e1071 from source
+          if: runner.os == 'macOS'
+          run: Rscript -e 'pak::pkg_install(c("wk", "e1071"), type = "source")'
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         env:
