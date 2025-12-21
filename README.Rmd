@@ -29,7 +29,7 @@ knitr::opts_chunk$set(
 
 ### Aim of the package
 
-**fwtraits** provides a seamless and robust access to the species ecological parameters, traits, or indicators from the **www.freshwaterecology.info database** (Schmidt-Kloiber & Hering 2015). The database hosts an array of ecological parameters for different taxonomic groups, including fish, macroinvertebrates, phytoplankton, diatoms, and phytobenthos. Experts periodically review the data to ensure quality. The data is used in ecological studies, primarily for functional diversity or macroecological analyses.
+**fwtraits** provides a seamless and robust access to the species ecological parameters, traits, or indicators from the **www.freshwaterecology.info database** (Schmidt-Kloiber & Hering 2015). The database hosts an array of ecological parameters for different taxonomic groups, including fish, macroinvertebrates, phytoplankton, diatoms, and phytobenthos. Experts periodically review the data to ensure quality. The data is used in ecological studies, primarily for functional diversity or macro-ecological analyses.
 
 **NOTE**
 
