@@ -1,4 +1,5 @@
 # Workflow derived from https://github.com/r-lib/actions/tree/v2/examples
+
 on:
   push:
     branches: [main, master]
@@ -40,19 +41,12 @@ jobs:
           http-user-agent: ${{ matrix.config.http-user-agent }}
           use-public-rspm: true
 
-      - name: Install pak
-        if: runner.os == 'macOS'
-        run: Rscript -e 'install.packages("pak", repos = "https://cran.rstudio.com")'
-
-      - name: Install wk and e1071 from source
+      # Required for e1071 and other Fortran packages on macOS ARM
+      - name: Install system dependencies (macOS)
         if: runner.os == 'macOS'
         run: |
-        tryCatch(
-        pak::pkg_install(c("wk", "e1071")),
-          error = function(e) {
-            install.packages(c("wk", "e1071"), repos = "https://cran.rstudio.com")
-          }
-        )
+          brew update
+          brew install gcc
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         env:
@@ -60,6 +54,7 @@ jobs:
         with:
           extra-packages: any::rcmdcheck
           needs: check
+          pak-lockfile: false
 
       - uses: r-lib/actions/check-r-package@v2
         with:
