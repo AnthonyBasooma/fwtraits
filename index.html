@@ -66,14 +66,17 @@
 <div class="section level3">
 <h3 id="aim-of-the-package">Aim of the package<a class="anchor" aria-label="anchor" href="#aim-of-the-package"></a>
 </h3>
-<p><strong>fwtraits</strong> provides a seamless and robust access to the species ecological parameters, traits, or indicators from the <strong>www.freshwaterecology.info database</strong> (Schmidt-Kloiber &amp; Hering 2015). The database hosts an array of ecological parameters for different taxonomic groups, including fish, macroinvertebrates, phytoplankton, diatoms, and phytobenthos. Experts periodically review the data to ensure quality. The data is used in ecological studies, primarily for functional diversity or macroecological analyses.</p>
+<p><strong>fwtraits</strong> provides a seamless and robust access to the species ecological parameters, traits, or indicators from the <strong>www.freshwaterecology.info database</strong> (Schmidt-Kloiber &amp; Hering 2015). The database hosts an array of ecological parameters for different taxonomic groups, including fish, macroinvertebrates, phytoplankton, diatoms, and phytobenthos. Experts periodically review the data to ensure quality. The data is used in ecological studies, primarily for functional diversity or macro-ecological analyses.</p>
 <p><strong>NOTE</strong></p>
 <ul>
 <li>To seamlessly access the databases, an API has been developed by the database hosts. Therefore, to freely access the database, the user is required to sign up and make a request for the API key.</li>
 </ul>
 <p><strong>Package installation</strong></p>
-<p>To access the package:</p>
+<p>Stable release on CRAN:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"fwtraits"</span><span class="op">)</span></span></code></pre></div>
+<p>Development version:</p>
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># install.packages("devtools")</span></span>
 <span></span>
 <span><span class="kw">if</span> <span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/ns-load.html" class="external-link">requireNamespace</a></span><span class="op">(</span><span class="st">"remotes"</span>, quietly <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span> <span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"remotes"</span><span class="op">)</span></span>

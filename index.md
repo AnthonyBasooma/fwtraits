@@ -11,7 +11,7 @@ The database hosts an array of ecological parameters for different
 taxonomic groups, including fish, macroinvertebrates, phytoplankton,
 diatoms, and phytobenthos. Experts periodically review the data to
 ensure quality. The data is used in ecological studies, primarily for
-functional diversity or macroecological analyses.
+functional diversity or macro-ecological analyses.
 
 **NOTE**
 
@@ -21,7 +21,13 @@ functional diversity or macroecological analyses.
 
 **Package installation**
 
-To access the package:
+Stable release on CRAN:
+
+``` r
+install.packages("fwtraits")
+```
+
+Development version:
 
 ``` r
 # install.packages("devtools")
