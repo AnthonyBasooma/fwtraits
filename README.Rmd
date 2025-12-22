@@ -37,7 +37,7 @@ knitr::opts_chunk$set(
 
 **Package installation**
 
-Stable releases on CRAN: 
+Stable release on CRAN: 
 
 ``` r
 install.packages("fwtraits")
