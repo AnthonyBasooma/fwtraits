@@ -21,7 +21,7 @@ functional diversity or macro-ecological analyses.
 
 **Package installation**
 
-Stable releases on CRAN:
+Stable release on CRAN:
 
 ``` r
 install.packages("fwtraits")
