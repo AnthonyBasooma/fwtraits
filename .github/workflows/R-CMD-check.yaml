@@ -35,12 +35,6 @@ jobs:
           r-version: ${{ matrix.config.r }}
           http-user-agent: ${{ matrix.config.http-user-agent }}
           use-public-rspm: true
-      - name: Install pak
-        if: runner.os == 'macOS'
-        run: Rscript -e 'install.packages("pak", repos = "https://cran.rstudio.com")'
-      - name: Install wk and e1071 from source
-        if: runner.os == 'macOS'
-        run: Rscript -e "tryCatch(pak::pkg_install(c('wk', 'e1071')), error = function(e) install.packages(c('wk', 'e1071'), repos = 'https://cran.rstudio.com'))"
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         env:
